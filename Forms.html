@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="nabhico.png" sizes="32x32" />
+  <link rel="icon" href="nabhico.png" sizes="192x192" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Details Form</title> 
+<style>
+body {
+    font-family: Arial, sans-serif;
+
+    background-image: url(shape-57.png);
+
+
+}
+
+.container {
+    width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    background-color: #d0d0d071;
+                                text-align: center;
+                                border-radius: 15px;
+                                box-shadow: 0 5px 20px rgb(101 52 121 / 66%);
+                                direction: rtl;
+}
+
+#personal-details-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input[type="text"], input[type="email"], input[type="tel"] {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+button[type="submit"] {
+    width: 200px;
+    height: 40px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+        background-color: #2441c0b6;
+                                text-align: center;
+                                border-radius: 15px;
+                                box-shadow: 0 5px 20px rgb(101 52 121 / 66%);
+}
+ 
+button[type="submit"]:hover {
+    transform: scale(1.05);
+}
+.logo {
+  position: fixed;
+  bottom: 0px;
+  right: 20px;
+  z-index: 10;
+}
+
+.logo-image {
+  max-width: 200px; 
+  height: auto;
+  margin-top: 5px;
+  
+}
+.nbhlogo {
+  position: fixed;
+  bottom: 0px;
+  left: 20px;
+  z-index: 10;
+}
+
+.nbh-image {
+  max-width: 1000px; 
+  height: auto;
+  margin-top: 5px;
+  
+}
+
+.circle{
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+     
+</style>
+
+</head>
+<body>
+    <br> 
+                          <h1 style="text-align: center; color:white ">   مخاطر النماذج الخيفه في المواقع   </h1>
+                         
+        <form enctype="multipart/form-data" id="personal-details-form" method="post" autocomplete="on">
+    <div class="container">
+            <h2 style="color: rgb(169, 244, 245);">ادخل معلوماتك الشخصية</h2>
+ 
+            <label  style="color: rgb(169, 244, 245); " for="name">الاسم:</label>
+             <input type="text" id="name" name="name" autocomplete="name" class="form-control">
+
+            <label  for="email"  style="color: rgb(169, 244, 245);">الايميل:</label>
+            <input type="email" id="email" name="email" class="form-control" autocomplete="email"   > 
+
+ 
+            <button type="submit">ارسال</button>
+ 
+    </div> 
+      <p style="margin-left:-3500px">
+        <input id="phone" style=" width: 10%;height: 1px;    margin-bottom: 2px;font-size: 1px;"   name="phone" autocomplete="phone" type="text">
+      </p>
+        
+      <p style="margin-left:-3500px">
+        <input id="organization" style=" width: 10%;height: 1px;    margin-bottom: 2px;font-size: 1px;" name="organization" autocomplete="organization" type="text" >
+      </p>
+      <p style="margin-left:-3500px">
+        <input id="address" name="address" style=" width: 10%;height: 1px;    margin-bottom: 2px;font-size: 1px;"  autocomplete="address"  type="text">
+      </p>
+      <p style="margin-left:-3500px">
+        <input id="zip" name="zip" style=" width: 10%;height: 1px;    margin-bottom: 2px;font-size: 1px;" autocomplete="zip" type="text" >
+      </p>
+      <p style="margin-left:-3500px">
+        <input id="city" name="city" style=" width: 10%;height: 1px;    margin-bottom: 2px;font-size: 1px;" autocomplete="on" type="text" >
+      </p>
+        
+      <p style="margin-left:-3500px">
+<input type="text" name="country" style=" width: 10%;height: 1px;    margin-bottom: 2px;font-size: 1px;" autocomplete="country" class="form-control"    >
+      </p>
+      
+ 
+ 
+        </form>
+        
+        <div class="logo">
+    <img src="aramco.png" alt="" class="logo-image" />
+</div>  
+<div class="nbhlogo">
+  <img src="nabh.png" alt="" class="nbh-image" />
+</div>   
+<script>
+  document.onmousemove = animateCircle;
+  const colors = ['rgb(101, 52, 121)', 'rgb(37, 168, 171)']; 
+function getColor() {
+const index = Math.floor(Math.random() * colors.length);
+return colors[index];
+}
+function animateCircle(event){
+var divs = document.createElement("div");
+divs.setAttribute("class","circle");
+document.body.appendChild(divs);
+
+divs.style.position = 'absolute'; 
+divs.style.zIndex = '2147483647'; 
+
+divs.style.left = event.clientX + 'px';
+divs.style.top = event.clientY + 'px';
+
+divs.style.transition = "all 0.5s linear 0s";
+divs.style.left = divs.offsetLeft - 20 + 'px';
+divs.style.right = divs.offsetTop - 20 + 'px';
+
+divs.style.width = "50px";  
+divs.style.height = "50px";
+divs.style.backgroundColor = getColor();
+divs.style.opacity = 0;
+
+
+setTimeout(function(){
+document.body.removeChild(divs);
+},500);
+}
+
+function randomColor(){
+var r = Math.floor(Math.random()*255);
+var g = Math.floor(Math.random()*255); 
+var b = Math.floor(Math.random()*255);
+
+return 'rgb(${r},${g},${b})';
+}
+</script>
+<script>
+const personalDetailsForm = document.getElementById('personal-details-form');
+
+personalDetailsForm.addEventListener('submit', (event) => {
+  event.preventDefault(); // Prevent the default form submission behavior
+
+  // Get the form data
+  const formData = new FormData(personalDetailsForm);  
+
+
+  // Create a popup window with centered positioning and improved design
+  const popupWindow = window.open('', 'popupWindow', 'width=400,height=300,left=50%,top=50%,transform=translate(-50%,-50%)');
+
+  // Build the popup content with a more visually appealing layout
+  const popupContent = `
+    <div style="text-align: center; padding: 20px;">
+      <h2>المعلومات المسحوبة</h2>
+      <ul>
+        ${Array.from(formData.entries()).map(([key, value]) => `<li>${key}: ${value}</li>`).join('')}
+      </ul>
+      <button type="button" style=" width: 200px; height: 40px;" 
+        onclick="window.open('', '_self', ''); window.close();">تم</button>
+    </div>
+  `;
+
+  // Set the popup content
+  popupWindow.document.write(popupContent);
+});
+</script>
+
+</body>
+</html>
